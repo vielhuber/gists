@@ -81,6 +81,7 @@
 - Pika: https://pika.art
 - Adobe Firefly: https://firefly.adobe.com
 - Midjourney Video: https://www.midjourney.com
+- fal.live: https://fal.live
 
 ### Browser
 - ChatGPT Atlas: https://openai.com/index/introducing-chatgpt-atlas
